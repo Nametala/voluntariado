@@ -4,11 +4,11 @@ Plataforma web que conecta voluntários a projetos sociais e ambientais em cidad
 
 ![Home com mapa interativo](docs/screenshot-home.png)
 
-## 📋 Sobre o projeto
+## Sobre o projeto
 
 O **Voluntariado** foi desenvolvido como projeto individual de Desenvolvimento Web, com o objetivo de facilitar a conexão entre pessoas dispostas a ajudar e projetos sociais em municípios de Minas Gerais. A aplicação permite consultar cidades atendidas, visualizar detalhes de cada projeto, favoritar iniciativas e simular contribuições financeiras.
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 - **Autenticação** — cadastro e login de usuários com persistência via `localStorage`
 - **Listagem dinâmica de cidades** — cards gerados a partir dos dados da API
@@ -18,7 +18,7 @@ O **Voluntariado** foi desenvolvido como projeto individual de Desenvolvimento W
 - **Simulação de doações** — modal com valores predefinidos ou personalizados
 - **CRUD administrativo** — gerenciamento de projetos de voluntariado via API REST
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 - **JavaScript** (vanilla, sem frameworks)
 - **Bootstrap 5** — layout responsivo e componentes de UI
@@ -26,7 +26,7 @@ O **Voluntariado** foi desenvolvido como projeto individual de Desenvolvimento W
 - **JSON Server** — API REST simulada para desenvolvimento
 - **localStorage** — persistência de sessão e favoritos no navegador
 
-## 🚀 Como executar
+##  Como executar
 
 ```bash
 # Clone o repositório
@@ -44,7 +44,7 @@ npm start
 
 A aplicação estará disponível em `http://localhost:3001`.
 
-## 📁 Estrutura do projeto
+##  Estrutura do projeto
 
 ```
 public/
@@ -62,11 +62,11 @@ public/
     └── favoritos.js               # Página de favoritos
 ```
 
-## 📸 Demonstração
+## Demonstração
 
 ![Mapa com localizações dos projetos](docs/screenshot-mapa.png)
 
-## 👤 Autor
+## Autor
 
 **Arthur Reis Nametala**
 Estudante de Engenharia de Software — PUC Minas
