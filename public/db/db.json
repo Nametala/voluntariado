@@ -1,0 +1,305 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "usuario": "admin",
+      "senha": "admin123",
+      "nome": "Administrador",
+      "admin": true
+    },
+    {
+      "nome": "user",
+      "usuario": "user",
+      "senha": "12345",
+      "admin": false,
+      "id": "8MkwWU5"
+    }
+  ],
+  "cidades": [
+    {
+      "id": "jequitinhonha",
+      "nome": "Jequitinhonha",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Par%C3%B3quia_S%C3%A3o_Miguel_e_Almas_de_Jequitinhonha.jpg",
+      "alt": "Paisagem natural do interior e rios de Minas Gerais",
+      "descricao": "Município do Vale do Jequitinhonha, região marcada por desafios sociais e grande riqueza cultural.",
+      "lat": -16.4344,
+      "lng": -41.0033,
+      "projetos": [
+        {
+          "id": "1001",
+          "titulo": "Cultura Viva",
+          "descricao": "Apoio a artesãos locais e preservação de tradições regionais.",
+          "imagem": "https://mid-noticias.curitiba.pr.gov.br/2025/00497330.jpg"
+        },
+        {
+          "id": "1002",
+          "titulo": "Semeando Água",
+          "descricao": "Construção de cisternas e conscientização hídrica comunitária.",
+          "imagem": "https://marcozero.org/wp-content/uploads/2022/08/cisternas.jpg"
+        }
+      ]
+    },
+    {
+      "id": "belo-horizonte",
+      "nome": "Belo Horizonte",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrG5Invm4occy5Lq8S037rwzkOdepET6IVZQ&s",
+      "alt": "Belo Horizonte",
+      "descricao": "Capital mineira com grande diversidade social. Voluntários em BH atuam em projetos de acolhimento e cultura.",
+      "lat": -19.9167,
+      "lng": -43.9345,
+      "projetos": [
+        {
+          "id": "1003",
+          "titulo": "Banho de Cidadania",
+          "descricao": "Unidades móveis oferecem banho e itens de higiene pessoal.",
+          "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlPtK-fppG8HsfTTyYxQANHqT7iiSqlfjp2w&s"
+        },
+        {
+          "id": "1004",
+          "titulo": "Sopão Solidário",
+          "descricao": "Distribuição de refeições noturnas preparadas por voluntários.",
+          "imagem": "https://s2-g1.glbimg.com/T77scgf7aJ-KOX500w8zjJw1ezM=/0x0:960x720/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/N/d/8QpH7VRuG8lpit8JD7tw/comida.jpg"
+        }
+      ]
+    },
+    {
+      "id": "uberlandia",
+      "nome": "Uberlândia",
+      "imagem": "https://i.pinimg.com/736x/10/d4/28/10d428c4c3e8e0744403a06e1c250878.jpg",
+      "alt": "Vista aérea de área urbana de Uberlândia",
+      "descricao": "Polo do Triângulo Mineiro com forte vocação educacional. Os projetos em Uberlândia focam em jovens e inovação.",
+      "lat": -18.9186,
+      "lng": -48.2772,
+      "projetos": [
+        {
+          "id": "1005",
+          "titulo": "Code for Good",
+          "descricao": "Aulas de programação gratuitas para jovens de baixa renda.",
+          "imagem": "https://catracalivre.com.br/wp-content/uploads/2019/07/curso-gratuito-de-programacao-2-450x300.jpg"
+        },
+        {
+          "id": "1006",
+          "titulo": "Esporte Transforma",
+          "descricao": "Incentivo à prática de esportes olímpicos nas escolas públicas.",
+          "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEXYfoiy7YHbCIvPQStNH93ZkfP0VaoAAAHg&s"
+        }
+      ]
+    },
+    {
+      "id": "ouro-preto",
+      "nome": "Ouro Preto",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ouro_Preto%2C_Brazil%2C_2011_%28cropped%29.jpg",
+      "alt": "Arquitetura histórica e colonial de Ouro Preto",
+      "descricao": "Referência em arquitetura colonial, Ouro Preto foca em projetos de preservação cultural e educação patrimonial.",
+      "lat": -20.3856,
+      "lng": -43.5036,
+      "projetos": [
+        {
+          "id": "1007",
+          "titulo": "Restauração Consciente",
+          "descricao": "Voluntários auxiliam na manutenção de fachadas e monumentos.",
+          "imagem": "https://noticias-br.aigrejadejesuscristo.org/media/960x540/Piracicaba-14.jpg"
+        },
+        {
+          "id": "1008",
+          "titulo": "Guias do Futuro",
+          "descricao": "Programa de capacitação para jovens estudantes atuarem como guias.",
+          "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCqgUOQfw4sNf-XvDemAym6uzxGxjBEeZDPQ&s"
+        }
+      ]
+    },
+    {
+      "id": "contagem",
+      "nome": "Contagem",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlOdIo0SGQcYS4pV3RsG4RJYqMH46NLUq7xw&s",
+      "alt": "Estruturas de um centro comercial e industrial",
+      "descricao": "Um dos principais polos industriais de Minas Gerais, Contagem se destaca por projetos de inclusão social.",
+      "lat": -19.9316,
+      "lng": -44.0538,
+      "projetos": [
+        {
+          "id": "1009",
+          "titulo": "Hortas Comunitárias",
+          "descricao": "Transformação de terrenos em espaços de cultivo de alimentos orgânicos.",
+          "imagem": "https://s2.glbimg.com/07d-8eNKPn2uOHCfQXR-mSKjp1s=/780x440/e.glbimg.com/og/ed/f/original/2014/01/17/horta_comunitaria_30-10-13_foto_marcos_luiz_1.jpg"
+        },
+        {
+          "id": "1010",
+          "titulo": "Capacitação Jovem",
+          "descricao": "Cursos gratuitos de tecnologia e programação.",
+          "imagem": "https://www.mt.senac.br/phpThumb/phpThumb.php?src=fotos_bancoimagens/1703.jpg&w=940&h=788&q=100&zc=T"
+        }
+      ]
+    },
+    {
+      "id": "nova-lima",
+      "nome": "Nova Lima",
+      "imagem": "https://m.ahstatic.com/is/image/accorhotels/aja_p_7002-26:3by2?fmt=jpg&op_usm=1.75,0.3,2,0&resMode=sharp2&iccEmbed=true&icc=sRGB&dpr=on,1.5&wid=335&hei=223&qlt=80",
+      "alt": "Montanhas e trilhas naturais",
+      "descricao": "Cercada por montanhas e trilhas, Nova Lima concentra seus esforços na proteção ambiental e sustentabilidade.",
+      "lat": -19.988,
+      "lng": -43.8471,
+      "projetos": [
+        {
+          "id": "1011",
+          "titulo": "Guardiões da Trilha",
+          "descricao": "Limpeza e conservação das trilhas e cachoeiras da região.",
+          "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOaTHlyINLVJBaWn57qovNKuCxYaiG961T4Q&s"
+        },
+        {
+          "id": "1012",
+          "titulo": "Recicla+",
+          "descricao": "Conscientização porta a porta sobre coleta seletiva.",
+          "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoKQquBvPp8YSzCUzo7QguJX-blgmv2f4mbQ&s"
+        }
+      ]
+    },
+    {
+      "id": "montes-claros",
+      "nome": "Montes Claros",
+      "imagem": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQO4aGYXC6LLq2eCl-6gvkuPPWWFJgnFoRVwTqANWn6pod8X0ZXR7RMFiIy5PZheTcOwLzgHfOE_xTNRdPBms2ohjk&s=19",
+      "alt": "Panorama da cidade de Montes Claros",
+      "descricao": "Principal cidade do norte de Minas, Montes Claros é um centro regional que atua fortemente na educação e saúde comunitária.",
+      "lat": -16.735,
+      "lng": -43.8616,
+      "projetos": [
+        {
+          "id": "1013",
+          "titulo": "Saúde nos Bairros",
+          "descricao": "Mutirões de atendimento médico e odontológico gratuito em comunidades periféricas.",
+          "imagem": "https://mid-noticias.curitiba.pr.gov.br/2019/00268969.jpg"
+        },
+        {
+          "id": "1014",
+          "titulo": "Biblioteca Viva",
+          "descricao": "Doação e distribuição de livros para escolas públicas da região norte.",
+          "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKH6taG0ypUCYRH9V8l5RE7dg4rHXJr_QFvA&s"
+        }
+      ]
+    },
+    {
+      "id": "juiz-de-fora",
+      "nome": "Juiz de Fora",
+      "imagem": "https://cdn-clubecandeias.s3.sa-east-1.amazonaws.com/uploads/2018/03/Conheca-Juiz-de-Fora-A-Princesa-de-Minas.jpg",
+      "alt": "Vista da cidade de Juiz de Fora com suas colinas",
+      "descricao": "Conhecida como a Manchester Mineira, Juiz de Fora une tradição industrial e universitária em projetos sociais inovadores.",
+      "lat": -21.7587,
+      "lng": -43.3503,
+      "projetos": [
+        {
+          "id": "1015",
+          "titulo": "Arte na Periferia",
+          "descricao": "Oficinas de música, dança e teatro para jovens em situação de vulnerabilidade.",
+          "imagem": "https://visitebrasilia.com.br/images/2024/10/20241023140858_l_violino3.jpg"
+        },
+        {
+          "id": "1016",
+          "titulo": "Alimenta JF",
+          "descricao": "Rede de distribuição de cestas básicas para famílias em insegurança alimentar.",
+          "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpqbLGuFHCexi8raIElcWtDtX-1P4Vq66j3A&s"
+        }
+      ]
+    },
+    {
+      "id": "diamantina",
+      "nome": "Diamantina",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSWkHKmq3Fjra4BESta_SkU8GypmJ_wLo7Aw&s",
+      "alt": "Centro histórico de Diamantina com casarões coloniais",
+      "descricao": "Patrimônio Mundial da UNESCO, Diamantina preserva sua história colonial e investe em projetos de turismo solidário e educação.",
+      "lat": -18.2453,
+      "lng": -43.6011,
+      "projetos": [
+        {
+          "id": "1017",
+          "titulo": "Turismo Solidário",
+          "descricao": "Capacitação de moradores locais para atuar no turismo histórico e cultural.",
+          "imagem": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/3/2025/08/Capacitacao-Descubra-Campo-Grande-2.jpeg"
+        },
+        {
+          "id": "1018",
+          "titulo": "Escola de Ofícios",
+          "descricao": "Ensino de artesanato tradicional como renda e preservação cultural.",
+          "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIs4cv1NYO5wytjAbokR88B0wc2R1sYCIfhg&s"
+        }
+      ]
+    },
+    {
+      "id": "pocos-de-caldas",
+      "nome": "Poços de Caldas",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOnfgFu4EDH_fa45u_aGTGZ5qsaVXtlpeGoA&s",
+      "alt": "Vista da cidade turística de Poços de Caldas",
+      "descricao": "Conhecida por seu turismo termal, Poços de Caldas desenvolve projetos voltados ao meio ambiente e ao acolhimento de idosos.",
+      "lat": -21.7946,
+      "lng": -46.5654,
+      "projetos": [
+        {
+          "id": "1019",
+          "titulo": "Cuidar é Amar",
+          "descricao": "Visitas semanais de voluntários a asilos e centros de convivência para idosos.",
+          "imagem": " https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsgQ9C4SlEAyIjBIhK35Mc2wsVfjVOc7e_LQ&s"
+        },
+        {
+          "id": "1020",
+          "titulo": "Verde Urbano",
+          "descricao": "Plantio de árvores e criação de jardins comunitários nos bairros da cidade.",
+          "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR5qKz8AuKyorib8QQ9gM3URpe1Kh7pS3eNQ&s"
+        }
+      ]
+    }
+  ],
+  "destaques": [
+    {
+      "id": "destaque-1",
+      "texto": "Filtre oportunidades por cidade, área de atuação ou tipo de compromisso. São dezenas de projetos cadastrados esperando por voluntários como você.",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMRTggx6fTzPJlRFMG1j6pSJ6froKvh4XF2g&s",
+      "alt": "Equipe de voluntários reunida discutindo projetos"
+    },
+    {
+      "id": "destaque-2",
+      "texto": "Representa uma organização social? Cadastre seus projetos gratuitamente e alcance voluntários em toda Minas Gerais.",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThaNoD5Fjjf1cULLHpwj75lEXPK2Ky6f-W_g&s",
+      "alt": "Mãos dadas em roda representando união e trabalho em equipe"
+    },
+    {
+      "id": "destaque-3",
+      "texto": "Campanha do agasalho arrecada mais de 2 toneladas de roupas para o inverno na capital mineira.",
+      "imagem": "https://bembacanalocacoes.com.br/wp-content/uploads/2024/06/Organizacao-guarda-roupa-inverno.jpg?ver=1718304791",
+      "alt": "Pilha de roupas de frio doadas"
+    },
+    {
+      "id": "destaque-4",
+      "texto": "Feira de adoção responsável garante um novo lar para 40 cães e gatos resgatados.",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRucVjgC_mx3Eevw3Ny5AzeVGm3nVZWF1U6LQ&s",
+      "alt": "Cachorrinhos aguardando adoção"
+    },
+    {
+      "id": "destaque-5",
+      "texto": "Voluntários retiram 500kg de lixo das margens da lagoa em grande ação conjunta de fim de semana.",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCR5-b-15i-7r15VPR-ICMqKO_aK2jivkAKw&s",
+      "alt": "Pessoas recolhendo lixo e limpando a natureza"
+    }
+  ],
+  "sobre": [
+    {
+      "id": "1",
+      "texto": "Nossa plataforma conecta pessoas apaixonadas por transformar o mundo a projetos sociais e ambientais que precisam de apoio. Acreditamos que a força do voluntariado é capaz de fortalecer comunidades e criar um futuro mais sustentável para todos."
+    }
+  ],
+  "favoritosData": [
+    {
+      "usuarioId": "1",
+      "cidadeId": "jequitinhonha",
+      "id": 2
+    },
+    {
+      "usuarioId": "1",
+      "cidadeId": "belo-horizonte",
+      "id": 3
+    },
+    {
+      "usuarioId": "1",
+      "cidadeId": "ouro-preto",
+      "id": 4
+    }
+  ]
+}

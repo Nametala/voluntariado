@@ -1,0 +1,24 @@
+{
+  "name": "voluntariado",
+  "version": "1.0.0",
+  "description": "Plataforma web para conectar voluntários a projetos sociais em cidades de Minas Gerais.",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server --watch public/db/db.json --static public --port 3001"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nametala/voluntariado.git"
+  },
+  "keywords": ["voluntariado", "bootstrap", "json-server", "mapbox"],
+  "author": "Arthur Reis Nametala",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Nametala/voluntariado/issues"
+  },
+  "homepage": "https://github.com/Nametala/voluntariado#readme",
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
